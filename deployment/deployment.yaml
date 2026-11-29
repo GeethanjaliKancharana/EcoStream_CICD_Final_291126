@@ -1,0 +1,24 @@
+
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: ecostream
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: ecostream
+  template:
+    metadata:
+      labels:
+        app: ecostream
+    spec:
+      containers:
+        - name: ecostream
+          image: ecostream:latest
+          imagePullPolicy: Never
+          ports:
+            - containerPort: 5000
+          env:
+            - name: PORT
+              value: "5000"
