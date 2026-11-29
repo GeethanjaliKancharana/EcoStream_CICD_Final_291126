@@ -25,3 +25,4 @@ npm-debug.log*
 Thumbs.db
 app/client/src/Admin_backup.jsx
 app/client/src/App_backup.jsx
+app/server/createAdmin.js
