@@ -9,12 +9,12 @@ pipeline {
         }
 
         stage('Java Build and Test') {
-            steps {
-                dir('java-service') {
-                    bat 'mvn clean test'
-                }
-            }
+    steps {
+        dir('java-service') {
+            bat '"C:\\Users\\K.GEETHANJALI\\Downloads\\apache-maven-3.9.16-bin\\apache-maven-3.9.16\\bin\\mvn.cmd" clean test'
         }
+    }
+}
 
         stage('Frontend Build') {
             steps {
