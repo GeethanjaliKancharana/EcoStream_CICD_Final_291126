@@ -1,0 +1,27 @@
+# Node.js dependencies
+**/node_modules/
+
+# Build output
+**/dist/
+**/build/
+java-service/target/
+
+# Environment variables and secrets
+**/.env
+**/.env.*
+!**/.env.example
+
+# Uploaded complaint photographs
+app/server/uploads/
+
+# Logs
+*.log
+npm-debug.log*
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+app/client/src/Admin_backup.jsx
+app/client/src/App_backup.jsx
